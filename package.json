@@ -1,0 +1,33 @@
+{
+  "name": "free-browser",
+  "version": "0.1.0",
+  "description": "Cross-platform installer and CLI wrapper around agent-browser so AI agents can drive a local browser consistently.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "bin": {
+    "free-browser": "./bin/free-browser.mjs"
+  },
+  "scripts": {
+    "free-browser:install": "node scripts/install.mjs",
+    "free-browser:install-skills": "node scripts/install-skills.mjs",
+    "free-browser:check": "node --check bin/free-browser.mjs && node --check scripts/install.mjs && node --check scripts/install-skills.mjs && echo \"syntax ok\"",
+    "free-browser:help": "node bin/free-browser.mjs help",
+    "free-browser:status": "node bin/free-browser.mjs status"
+  },
+  "files": [
+    "bin/",
+    "scripts/",
+    "skills/",
+    "README.md"
+  ],
+  "keywords": [
+    "agent-browser",
+    "browser",
+    "cli",
+    "agent",
+    "skills"
+  ]
+}

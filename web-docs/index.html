@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>free-browser docs</title>
+    <link rel="stylesheet" href="../../../assets/styles.css" />
+  </head>
+  <body>
+    <div class="doc-root">
+      <div class="container">
+        <header class="hero">
+          <h1 class="brand brand--hub">
+            <span class="angle" aria-hidden="true">&lt;</span>
+            <span class="name">free-browser</span>
+            <span class="angle" aria-hidden="true">&gt;</span>
+          </h1>
+          <p class="tagline">
+            <span class="prompt" aria-hidden="true">// </span>
+            Local browser bridge for AI agents.
+          </p>
+          <p class="hero-lead">
+            Install a stable local wrapper for <code>agent-browser</code> and open pages through a
+            consistent CDP endpoint.
+          </p>
+        </header>
+
+        <section class="card" aria-labelledby="install-heading">
+          <div class="card-header">
+            <h2 id="install-heading">Install</h2>
+            <p>Run once to install dependencies and register the local CLI.</p>
+          </div>
+          <div class="card-body">
+            <pre><code>cd apps/free-browser
+npm run free-browser:install</code></pre>
+            <p>
+              Works the same on macOS, Linux and Windows. The installer asks which harness agent
+              (Claude, Free Code, Codex, Copilot, Cursor) the skill should be installed for; set
+              <code>FREE_BROWSER_AGENT</code> to choose non-interactively, or
+              <code>FREE_BROWSER_SKILLS_DIR</code> to override the destination directory.
+            </p>
+          </div>
+        </section>
+
+        <section class="card" aria-labelledby="quick-test-heading">
+          <div class="card-header">
+            <h2 id="quick-test-heading">Quick test</h2>
+          </div>
+          <div class="card-body">
+            <pre><code>~/.free-browser/bin/free-browser status
+~/.free-browser/bin/free-browser open "https://www.google.com" "Google"</code></pre>
+          </div>
+        </section>
+
+        <section class="card" aria-labelledby="links-heading">
+          <div class="card-header">
+            <h2 id="links-heading">Useful links</h2>
+          </div>
+          <div class="card-body">
+            <div class="cta-row" style="justify-content:flex-start;">
+              <a href="../README.md" class="btn btn-primary">README</a>
+              <a href="../../../index.html" class="btn btn-outline">Back to Hub</a>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+    <script src="../../../assets/theme.js" defer></script>
+  </body>
+</html>
